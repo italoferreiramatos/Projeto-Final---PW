@@ -1,0 +1,222 @@
+/* CSS da página do ecommerce */
+:root {
+  --header: #c25433;
+  --main: #faddd3c7;
+  --footer: #7e655e;
+  --creme: #f7d977;
+  --contrast: #be9b737c;
+  --entrar: #22ee55c0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.ecommerce {
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+
+  .header-ecommerce {
+    background-color: var(--header);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    padding: 40px 24px;
+    border-bottom: solid 5px var(--creme);
+
+    .icone-topo {
+      font-size: 2rem;
+    }
+
+    form {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      padding: 24px 0;
+      width: 100%;
+      max-width: 720px;
+
+      input {
+        padding: 10px 14px;
+        border: solid 3px var(--creme);
+        border-radius: 20px;
+        margin: 2px 5px;
+        transition: background-color 0.6s;
+      }
+
+      input:hover {
+        background-color: var(--creme);
+        border-color: white;
+      }
+
+      #Pesquisa {
+        width: 100%;
+      }
+
+      button {
+        border: solid 3px var(--creme);
+        border-radius: 20px;
+        background-color: var(--entrar);
+        color: white;
+        font-weight: bold;
+        padding: 10px 18px;
+        white-space: nowrap;
+        transition: background-color 0.6s, border-color 0.6s;
+      }
+
+      button:hover {
+        cursor: pointer;
+        background-color: #047a22c0;
+        border-color: white;
+      }
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      align-items: center;
+      width: 100%;
+      gap: 15px;
+      font-size: 0.9rem;
+
+      a {
+        text-decoration: none;
+        color: var(--creme);
+      }
+
+    }
+  }
+
+  .main-ecommerce {
+    background-color: var(--main);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 24px;
+
+    h2 {
+      padding-bottom: 24px;
+    }
+  }
+
+  /* BENTO GRID DE PRODUTOS */
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    width: 100%;
+    max-width: 1200px;
+    
+
+    article {
+      background-color: white;
+      border: 2px solid gray;
+      border-radius: 16px;
+      padding: 20px;
+      min-height: 210px;
+      transition: background-color 0.6s;
+
+      a {
+        text-decoration: none;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+        gap: 10px;
+        text-align: center;
+      }
+
+      img {
+        max-width: 100%;
+        max-height: 140px;
+        object-fit: contain;
+      }
+
+      h4 {
+        color: black;
+        font-weight: bold;
+      }
+
+      p {
+        color: gray;
+        font-weight: bold;
+      }
+
+      #PRECO {
+        color: var(--header);
+        margin-top: auto;
+      }
+    }
+      
+    article:hover {
+        background-color: var(--creme);
+        border-color: var(--header);
+    }
+  }
+
+  /* Composição Bento em telas maiores */
+  @media (min-width: 768px) {
+    .cards {
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: minmax(200px, auto);
+      grid-auto-flow: dense;
+
+      /* Card 1 em destaque (2x2) */
+      article:first-child {
+        grid-column: span 2;
+        grid-row: span 2;
+
+        img {
+          max-height: 240px;
+        }
+      }
+    }
+  }
+
+  .footer-ecommerce {
+    background-color: var(--footer);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 24px;
+    border-top: solid 3px var(--creme);
+
+    img {
+      height: 30px;
+      margin-right: 10px;
+    }
+
+    h4 {
+      display: flex;
+      align-items: center;
+      color: white;
+      padding: 5px;
+    }
+
+    .Rodape-Carrinho {
+      position: fixed;
+      bottom: 3%;
+      right: 3%;
+      padding: 15px;
+      border: var(--creme) solid 4px;
+      background-color: var(--header);
+      border-radius: 50px;
+      cursor: pointer;
+    }
+
+      button {
+        background-color: #c25433;
+        border: none;
+        font-size: 20px;
+        cursor: pointer;
+      }
+  }
+}

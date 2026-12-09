@@ -1,0 +1,186 @@
+/* CSS da página do inicio */
+* {
+  --header: #c25433;
+  --main: #faddd3;
+  --footer: #7e655e;
+  --creme: #f7d977;
+  --contrast: #be9b73;
+  --entrar: #22ee55c0;
+  --sobre: #f5cc15ab;
+}
+
+.inicio {
+
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 20px;
+  padding: 20px;
+  background-color: var(--main);
+
+}
+
+.header-inicio,
+.main-inicio,
+.footer-inicio {
+  border-radius: 20px;
+}
+
+/* Cabeçalho */
+
+.header-inicio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 28px;
+  color: white;
+  text-align: center;
+  background-color: var(--header);
+  border-bottom: solid 5px var(--creme);
+}
+
+/* Conteúdo principal */
+
+.main-inicio {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: stretch;
+  gap: 20px;
+}
+
+/* Imagem de apresentação */
+
+.main-inicio > img {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  object-fit: cover;
+  border: 2px solid var(--creme);
+  border-radius: 20px;
+}
+
+/* Área de entrada */
+
+.Entrar {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+  padding: 32px;
+  border: 2px solid var(--creme);
+  border-radius: 20px;
+  background-color: whitesmoke;
+}
+
+.Entrar h3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+}
+
+/* Botões */
+
+.Entrar div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.Entrar a {
+  text-decoration: none;
+  font-weight: bold;
+  font-size: large;
+  color: black;
+  border: 2px solid var(--creme);
+  padding: 12px 24px;
+  border-radius: 10px;
+}
+
+#Site {
+  transition: background-color 0.7s, border 0.1s;
+  background-color: var(--entrar);
+  
+}
+#Site:hover {
+  background-color: green;
+  border: 3px solid var(--creme);
+  color: white;
+}
+
+#Sobre {
+  transition: background-color 0.7s, border 0.1s;
+  background-color: var(--sobre);
+}
+#Sobre:hover {
+  background-color: orangered;
+  border: 3px solid var(--creme);
+  color: white;
+}
+
+
+/* Rodapé */
+
+.footer-inicio {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  color: white;
+  background-color: var(--footer);
+  border-top: solid 3px var(--creme);
+}
+
+.footer-inicio img {
+  height: 30px;
+  margin-right: 10px;
+}
+
+.footer-inicio h4 {
+  display: flex;
+  align-items: center;
+  padding: 5px;
+}
+
+/* Responsividade */
+
+@media (max-width: 700px) {
+
+  .inicio {
+    gap: 14px;
+    padding: 14px;
+  }
+
+  .main-inicio {
+    grid-template-columns: 1fr;
+  }
+
+  .main-inicio > img {
+    min-height: 220px;
+    max-height: 350px;
+  }
+
+  .Entrar {
+    padding: 24px;
+  }
+
+  .Entrar div {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .Entrar a {
+    box-sizing: border-box;
+    width: 100%;
+    text-align: center;
+  }
+
+}

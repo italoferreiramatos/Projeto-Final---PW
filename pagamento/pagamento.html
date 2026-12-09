@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💳 Pagamento - Ecommerce 2026</title>
+  <link rel="shortcut icon" href="../assets/logo.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="../global.css">
+  <link rel="stylesheet" href="pagamento.css">
+</head>
+<body class="pagamento">
+
+    <header class="header-pagamento">
+        <h1>Ecommerce - 2026</h1>
+        <h2>🛒</h2>
+        <br>
+        <br>
+        <h2>O lugar onde você de fato compra barato 💸</h2>
+
+        <nav>
+            <a href="../ecommerce/ecommerce.html"><h3>🏷️Ofertas</h3></a>
+            <a href="../carrinho/carrinho.html"><h3>🛒Meu Carrinho</h3></a>
+            <a href="https://github.com/italoferreiramatos/Projeto-Final---PW"><h3>ℹ️Sobre Nós</h3></a>
+        </nav>
+        
+    </header>
+    <main class="main-pagamento">
+
+        <section class="card">
+        <article id="Info-pagamento">
+        <h2 id="Titulo-Resumo">Resumo do Pedido</h2>
+        
+        <ul id="itens-pedido">
+
+        </ul>
+            
+        <p>Frete Expresso: <strong>GRÁTIS</strong></p>
+
+        <h2 id="total-pedido">Valor Total: R$ 0,00</h2>
+        
+        <h4>Endereço de Entrega: </h4>
+        <p>Av.Paulista, 1000 - São Paulo/SP</p>
+        </article>
+
+
+        <article class="Sobre-pagamento">
+            
+            <h3 data-campo="valor">Valor total</h3>
+            <h3>Forma de pagamento:</h3>
+
+            <article class="tipo-pagamento">
+
+            <a id="Chave-Pix" href="#" data-forma="pix">
+                <h4>🔑<br>Chave Pix</h4>
+            </a>
+            <a id="Credito" href="#" data-forma="credito">
+                <h4>💳<br>Cartão de Crédito</h4>
+            </a>
+            <a id="Boleto" href="#" data-forma="boleto">
+                <h4>🧾<br>Boleto</h4>
+            </a>
+
+            </article>
+
+            <div id="Detalhes-pagamento">
+                <p>Selecione uma forma de pagamento.</p>
+            </div>
+
+            
+        </article>
+
+        <section id="confirmacao" hidden>
+            <h2>✅ Pedido realizado!</h2>
+            <h3>Seu pedido foi realizado com sucesso!</h3>
+            <p>Obrigado por comprar conosco!</p>
+
+            <a href="../ecommerce/ecommerce.html">
+                Voltar para a loja
+            </a>
+        </section>
+
+        </section>
+
+        <article class="Compra-Carrinho">
+            <button type="button" id="Carrinho" >
+                Voltar para o Carrinho 🛒
+            </button>
+
+            <button type="button" id="Finalizar-Compra" >
+                Finalizar Compra 💳
+            </button>
+        </article>
+
+    </main>
+    <footer class="footer-pagamento">
+        <h4><img src="../assets/logo.jpg" alt="logo.png" />Ecommerce - 2026</h4>
+        <h4>Colocar imagem ou descrição do site</h4>
+    </footer>
+
+  <script src="pagamento.js"></script>
+</body>
+</html>

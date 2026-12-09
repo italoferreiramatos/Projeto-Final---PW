@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🛒 Carrinho - Ecommerce 2026</title>
+  <link rel="shortcut icon" href="../assets/logo.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="../global.css">
+  <link rel="stylesheet" href="carrinho.css">
+</head>
+<body class="carrinho">
+
+    <header class="header-carrinho">
+        <h1>Ecommerce - 2026</h1>
+        <h2>🛒</h2>
+        <br>
+        <br>
+        <h2>O lugar onde você de fato compra barato 💸</h2>
+
+        <nav>
+            <a href="../ecommerce/ecommerce.html"><h3>🏷️Ofertas</h3></a>
+            <a href="../carrinho/carrinho.html"><h3>🛒Meu Carrinho</h3></a>
+            <a href="https://github.com/italoferreiramatos/Projeto-Final---PW"><h3>ℹ️Sobre Nós</h3></a>
+        </nav>
+        
+    </header>
+    <main class="main-carrinho">
+
+        <article class="info-carrinho">
+            <h2>Carrinho</h2>
+            <h4>Veja os itens presentes no seu carrinho 🛒</h4>
+        </article>
+         <section class="conteudo-carrinho">
+
+        <!-- Produtos adicionados ao carrinho -->
+        <div class="lista-carrinho" id="lista-carrinho">
+
+            <!-- O JavaScript irá inserir os produtos aqui -->
+
+        </div>
+
+        <!-- Resumo da compra -->
+        <div class="resumo-carrinho">
+
+            <h2>Resumo da compra</h2>
+
+            <h3>Subtotal:</h3>
+                <h2 id="subtotal">R$ 0,00</h2>
+            
+            <h3>Frete:</h3>
+                <h3 id="frete">A calcular</h3>
+            
+            <h3>Total:</h3>
+                <h2 id="total">R$ 0,00</h2>
+           
+            <button id="finalizar-compra" href="../pagamento/pagamento.html">
+                Finalizar compra
+            </button>
+
+            <button id="limpar-carrinho">
+                Limpar carrinho
+            </button>
+
+        </div>
+
+    </section>
+
+    </main>
+    <footer class="footer-carrinho">
+        <h4><img src="../assets/logo.jpg" alt="logo.png" />Ecommerce - 2026</h4>
+        <h4>Colocar imagem ou descrição do site</h4>
+    </footer>
+
+    <script src="carrinho.js"></script>
+</body>
+</html>

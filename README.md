@@ -1,27 +1,60 @@
-<<<<<<< HEAD
 # Ecommerce 2026 – Bento Grid Design
 
-Projeto final de Programação Web (HTML, CSS e JavaScript puros).
+Projeto final da disciplina de Programação Web, desenvolvido com HTML, CSS e JavaScript puros.
 
-## Páginas
+**Repositório:** Projeto-Final---PW
+
+Contém uma página web de e-commerce desenvolvida como parte do projeto final da disciplina de Programação Web.
+
+## Integrantes:
+
+- Ítalo Ferreira Da Silva Matos
+- Caio De Almeida Paiva
+- Henryk Dos Santos Silva
+- Lucas Ribeiro Campos
+- Ezequiel Feliciano Dos Santos
+
+## 1. Resumo do projeto
+
+Este trabalho documenta o projeto final da disciplina de Programação Web, um e-commerce desenvolvido com HTML, CSS e JavaScript puros, e tem como objetivo explicar a aplicação da técnica de Bento Design no layout da vitrine de produtos.
+
+O Bento Design organiza a interface em blocos modulares de tamanhos variados, criando hierarquia visual e facilitando a leitura. Como método, foram descritos o conceito e a relevância da técnica no desenvolvimento web e analisados os trechos de código do projeto responsáveis por sua implementação.
+
+Os produtos são cadastrados em um vetor de objetos, convertidos em cards por JavaScript e dispostos em uma grade criada com CSS Grid, que passa de uma para quatro colunas em telas a partir de 768 pixels e destaca o primeiro produto em um bloco de duas colunas por duas linhas.
+
+Como resultado, obteve-se uma vitrine responsiva, organizada e simples de manter, pois novos produtos são incluídos apenas no vetor de dados.
+
+Conclui-se que o Bento Grid, combinado com cards gerados dinamicamente, melhora a apresentação dos produtos sem exigir bibliotecas externas.
+
+## 2. Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript puro
+- CSS Grid
+- LocalStorage
+
+## 3. Organização das páginas
+
 - `inicio/inicio.html`
 - `login/login.html`
 - `ecommerce/ecommerce.html`
 - `produto/produto.html`
 - `pagamento/pagamento.html`
+- `carrinho/carrinho.html`
 
-`index.html` (raiz) apenas redireciona para o início, para o GitHub Pages.
+## 4. Funcionalidades
 
-## Como rodar
-Abra `index.html` no navegador.
+- Apresentação dos produtos em uma vitrine com Bento Grid.
+- Geração dinâmica dos cards utilizando JavaScript.
+- Pesquisa de produtos.
+- Visualização dos detalhes dos produtos.
+- Adição e gerenciamento de produtos no carrinho.
+- Armazenamento dos dados do carrinho utilizando LocalStorage.
+- Seleção de formas de pagamento.
+- Simulação da finalização da compra.
 
-## GitHub Pages
-Settings → Pages → Deploy from a branch → main → / (root).
+## 5. Como executar o projeto
 
-## Integrantes
-- Nome 1
-- Nome 2
-=======
-# Projeto-Final---PW
-Contém uma página web ecommerce para o projeto final da matéria de programação web.
->>>>>>> 47fa607bfe201b566b0b89b9d9bcf56598a2046a
+Abra o arquivo `.html` no navegador ou utilize uma extensão do VS Code chamada de `Live Server`, 
+nela execute o comando: `Alt + L` + `Alt + O` no arquivo `.html` executável.
